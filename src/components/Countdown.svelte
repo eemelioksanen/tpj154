@@ -67,4 +67,28 @@
     font-weight: 400;
     font-style: italic;
   }
+
+  /* Mobile: 480px and below */
+  @media (max-width: 480px) {
+    .countdown {
+      --font-size: 1.25rem;
+    }
+
+    .timer {
+      gap: 0.75rem;
+      padding: 1rem;
+    }
+  }
+
+  /* Tablet: 481px - 768px */
+  @media (min-width: 481px) and (max-width: 768px) {
+    .countdown {
+      --font-size: 2rem;
+    }
+
+    .timer {
+      gap: 1rem;
+      padding: 1.5rem;
+    }
+  }
 </style>

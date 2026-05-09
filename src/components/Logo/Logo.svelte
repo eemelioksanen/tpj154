@@ -5,15 +5,13 @@
 
   type logonName = 'TPMK' | 'AYY' | 'TJ'
 
-  export let color: string = 'black'
-  export let size: number = 240
   export let name: logonName
 </script>
 
 {#if name === 'TPMK'}
-  <TPMK {color} {size} />
+  <TPMK />
 {:else if name === 'AYY'}
-  <AYY {color} {size} />
+  <AYY />
 {:else if name === 'TJ'}
-  <TJ {color} {size} />
+  <TJ />
 {/if}

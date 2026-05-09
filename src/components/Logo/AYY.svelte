@@ -1,13 +1,4 @@
-<script lang="ts">
-  export let color: string
-  export let size: number
-</script>
-
-<svg
-  version="1.1"
-  width={size}
-  style="--logo-color: {color}"
-  viewBox="0 0 250 66.521331"
+<svg version="1.1" width="var(--logo-size)" viewBox="0 0 250 66.521331"
   ><g transform="matrix(1.3333333,0,0,-1.3333333,-460.18986,428.45186)"
     ><g id="g12" transform="translate(18.915206)"
       ><g id="g14" clip-path="url(#clipPath18)"

@@ -1,15 +1,12 @@
 <script lang="ts">
-  export let color: string
-  export let size: number
 </script>
 
 <svg
   version="1.1"
   id="svg2"
   xml:space="preserve"
-  width={size}
+  width="var(--logo-size)"
   viewBox="0 0 240 146.21179"
-  style="--logo-color: {color}"
 >
   <g transform="matrix(1.3333333,0,0,-1.3333333,-40.464853,167.6602)">
     <g id="g12" transform="translate(47.175742)">
@@ -318,13 +315,3 @@
     </g>
   </g>
 </svg>
-
-<style>
-  svg {
-    color: var(--logo-color, var(--logo-color));
-  }
-
-  :global(:root) {
-    --logo-color: var(--logo-color);
-  }
-</style>
