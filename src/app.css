@@ -1,0 +1,26 @@
+body {
+  /* Set the size of the squares here */
+  --square-size: 7.5rem;
+  --color-light: #ffffff;
+  --color-dark: #e5e5e5;
+
+  margin: 0;
+  min-height: 100vh;
+
+  background-color: var(--color-light);
+  background-image:
+    linear-gradient(45deg, var(--color-dark) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--color-dark) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--color-dark) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--color-dark) 75%);
+
+  /* The magic math: background-size is 2x the square size */
+  background-size: calc(var(--square-size) * 2) calc(var(--square-size) * 2);
+
+  /* Offset the gradients to create the alternating pattern */
+  background-position:
+    0 0,
+    0 var(--square-size),
+    var(--square-size) calc(var(--square-size) * -1),
+    var(--square-size) 0px;
+}
