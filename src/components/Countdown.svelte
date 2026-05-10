@@ -1,7 +1,7 @@
 <script>
   import { onMount } from 'svelte'
 
-  const targetDate = new Date('2026-11-02T00:00:00+02:00').getTime()
+  const targetDate = new Date('2026-10-30T00:00:00+02:00').getTime()
 
   let now = Date.now()
   let remaining = targetDate - now
