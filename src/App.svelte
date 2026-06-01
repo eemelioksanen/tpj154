@@ -1,8 +1,6 @@
 <script lang="ts">
   import Countdown from './components/Countdown.svelte'
   import Logo from './components/Logo/Logo.svelte'
-
-  const logoColor: string = 'black'
 </script>
 
 <div class="container">
