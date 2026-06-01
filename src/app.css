@@ -1,8 +1,21 @@
+:root {
+  /* Colors */
+  --color-lightpink: #f7afc9;
+  --color-pink: #ee3f7f;
+  --color-red: #ef3f23;
+  --color-brown: #771114;
+  --color-darkgrey: #526964;
+  --color-lightgrey: #819994;
+  --color-blue: #a8dbd2;
+  --color-white: #ffefd1;
+  --color-turquoise: #0b977d;
+}
+
 body {
   /* Set the size of the squares here */
   --square-size: 7.5rem;
-  --color-light: #ffffff;
-  --color-dark: #e5e5e5;
+  --color-light: var(--color-white);
+  --color-dark: var(--color-lightpink);
 
   margin: 0;
   min-height: 100vh;
@@ -23,4 +36,19 @@ body {
     0 var(--square-size),
     var(--square-size) calc(var(--square-size) * -1),
     var(--square-size) 0px;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  --logo-size: 10rem;
+  --logo-color: var(--color-brown);
+}
+
+/* Mobile: 480px and below */
+@media (max-width: 480px) {
+  html,
+  body {
+    --logo-size: 6rem;
+  }
 }

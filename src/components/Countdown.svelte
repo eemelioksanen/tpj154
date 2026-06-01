@@ -38,6 +38,7 @@
   }
 
   .timer {
+    color: var(--color-pink);
     display: flex;
     font-size: var(--font-size);
     gap: 1.5rem;

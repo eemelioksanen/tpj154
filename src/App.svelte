@@ -15,12 +15,6 @@
 </div>
 
 <style>
-  :global(html, body) {
-    overflow-x: hidden;
-    --logo-size: 10rem;
-    --logo-color: black;
-  }
-
   .container {
     min-height: 100vh;
     display: flex;
@@ -38,12 +32,5 @@
     gap: 1rem;
     justify-content: center;
     flex-wrap: wrap;
-  }
-
-  /* Mobile: 480px and below */
-  @media (max-width: 480px) {
-    :global(html, body) {
-      --logo-size: 6rem;
-    }
   }
 </style>
