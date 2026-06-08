@@ -1,4 +1,9 @@
-<svg version="1.1" width="var(--logo-size)" viewBox="0 0 1100 657.19637">
+<svg
+  version="1.1"
+  width="100%"
+  style="width: var(--logo-size)"
+  viewBox="0 0 1100 657.19637"
+>
   <g transform="matrix(1.3333333,0,0,-1.3333333,-34.02028,884.49184)">
     <g id="g12" transform="translate(148.78766)">
       <g id="g14" clip-path="url(#clipPath18)">

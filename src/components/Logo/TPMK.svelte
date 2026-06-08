@@ -5,7 +5,8 @@
   version="1.1"
   id="svg2"
   xml:space="preserve"
-  width="var(--logo-size)"
+  width="100%"
+  style="width: var(--logo-size)"
   viewBox="0 0 240 146.21179"
 >
   <g transform="matrix(1.3333333,0,0,-1.3333333,-40.464853,167.6602)">
