@@ -42,7 +42,6 @@
     display: flex;
     font-size: var(--font-size);
     gap: 1.5rem;
-    font-family: sans-serif;
     justify-content: center;
     padding: 2rem;
     border-radius: 8px;
@@ -58,14 +57,6 @@
   }
 
   .unit {
-    font-family: 'Changa One', sans-serif;
-    font-weight: 400;
-    font-style: normal;
-  }
-
-  .unit {
-    font-family: 'Changa One', sans-serif;
-    font-weight: 400;
     font-style: italic;
   }
 

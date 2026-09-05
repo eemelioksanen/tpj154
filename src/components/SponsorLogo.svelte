@@ -1,0 +1,27 @@
+<script lang="ts">
+  import TEK from '../assets/TEK.png'
+  import Granlund from '../assets/Granlund.png'
+  import AInsinoorit from '../assets/A-insinoorit.png'
+
+  type SponsorName = 'TEK' | 'Granlund' | 'A-insinoorit'
+
+  export let name: SponsorName
+  export let width = '12rem'
+  export let height = 'auto'
+
+  const logos = { TEK, Granlund, 'A-insinoorit': AInsinoorit }
+</script>
+
+<img
+  src={logos[name]}
+  alt={`${name} logo`}
+  style:--sponsor-logo-width={width}
+  style:--sponsor-logo-height={height}
+/>
+
+<style>
+  img {
+    width: var(--sponsor-logo-width, 12rem);
+    height: var(--sponsor-logo-height, auto);
+  }
+</style>

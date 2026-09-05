@@ -63,7 +63,7 @@
             d="m 0,0 c 0,0 -49.799,15.009 -40.913,105.838 0,0 19.953,-10.652 40.913,0.848"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 3;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -79,7 +79,7 @@
             d="m 0,0 c 0,0 49.623,15.009 40.767,105.838 0,0 -19.881,-10.652 -40.767,0.848"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 3;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -95,7 +95,7 @@
             d="m 0,0 c 0,-12.137 9.838,-21.975 21.974,-21.975 12.136,0 21.974,9.838 21.974,21.975 0,12.136 -9.838,21.973 -21.974,21.973 C 9.838,21.973 0,12.136 0,0 Z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 6;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -110,7 +110,7 @@
           <path
             d="M 0,0 H -6.052 L -6.58,4.63 h 6.932 z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -123,7 +123,7 @@
             d="M 0,0 H -6.052 L -6.58,4.63 h 6.932 z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -138,7 +138,7 @@
           <path
             d="m 0,0 -4.793,3.696 2.411,3.99 5.486,-4.234 z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -151,7 +151,7 @@
             d="m 0,0 -4.793,3.696 2.411,3.99 5.486,-4.234 z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -166,7 +166,7 @@
           <path
             d="M 0,0 -1.584,5.841 2.746,7.562 4.56,0.872 Z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -179,7 +179,7 @@
             d="M 0,0 -1.584,5.841 2.746,7.562 4.56,0.872 Z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -194,7 +194,7 @@
           <path
             d="M 0,0 2.343,5.581 6.815,4.275 4.134,-2.115 Z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -207,7 +207,7 @@
             d="M 0,0 2.343,5.581 6.815,4.275 4.134,-2.115 Z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -222,7 +222,7 @@
           <path
             d="M 0,0 5.582,2.341 7.857,-1.725 1.466,-4.405 Z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -235,7 +235,7 @@
             d="M 0,0 5.582,2.341 7.857,-1.725 1.466,-4.405 Z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -250,7 +250,7 @@
           <path
             d="M 0,0 1.585,5.841 -2.746,7.562 -4.56,0.872 Z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -263,7 +263,7 @@
             d="M 0,0 1.585,5.841 -2.746,7.562 -4.56,0.872 Z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -278,7 +278,7 @@
           <path
             d="m 0,0 -2.343,5.581 -4.472,-1.306 2.681,-6.39 z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -291,7 +291,7 @@
             d="m 0,0 -2.343,5.581 -4.472,-1.306 2.681,-6.39 z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -306,7 +306,7 @@
           <path
             d="m 0,0 -5.583,2.341 -2.275,-4.067 6.391,-2.679 z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -319,7 +319,7 @@
             d="m 0,0 -5.583,2.341 -2.275,-4.067 6.391,-2.679 z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;
@@ -334,7 +334,7 @@
           <path
             d="M 0,0 4.793,3.696 2.382,7.686 -3.105,3.452 Z"
             style="
-              fill: #b9d8c2;
+              fill: #771114;
               fill-opacity: 1;
               fill-rule: nonzero;
               stroke: none;
@@ -347,7 +347,7 @@
             d="M 0,0 4.793,3.696 2.382,7.686 -3.105,3.452 Z"
             style="
               fill: none;
-              stroke: #b9d8c2;
+              stroke: #771114;
               stroke-width: 1;
               stroke-linecap: butt;
               stroke-linejoin: miter;

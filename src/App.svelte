@@ -1,18 +1,44 @@
 <script lang="ts">
   import Countdown from './components/Countdown.svelte'
-  import Logo from './components/Logo/Logo.svelte'
+  import Logo from './components/Logo.svelte'
+  import SponsorLogo from './components/SponsorLogo.svelte'
 </script>
 
 <div class="container">
-  <Countdown />
-  <div class="logo-container">
-    <Logo name="TPMK" />
-    <Logo name="AYY" />
-    <Logo name="TJ" />
+  <div class="content">
+    <Countdown />
+    <div class="logo-container">
+      <Logo name="TPMK" />
+      <Logo name="AYY" />
+      <Logo name="TJ" />
+      <Logo name="IE" />
+    </div>
+  </div>
+  <div class="sponsor content">
+    <div class="sponsor-text">Teekkariutta tukemassa</div>
+    <div class="sponsor-logo-container">
+      <SponsorLogo name="TEK" width="12rem" />
+      <SponsorLogo name="Granlund" width="10rem" />
+      <SponsorLogo name="A-insinoorit" width="14rem" />
+    </div>
   </div>
 </div>
 
 <style>
+  .content {
+    display: flex;
+    max-width: 80rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .sponsor {
+    padding: 2rem;
+    border-radius: 2rem;
+    width: 100%;
+  }
+
   .container {
     min-height: 100vh;
     display: flex;
@@ -22,6 +48,7 @@
     padding: 0 1rem;
     box-sizing: border-box;
     width: 100%;
+    gap: 10rem;
   }
 
   .logo-container {
@@ -30,5 +57,25 @@
     gap: 1rem;
     justify-content: center;
     flex-wrap: wrap;
+  }
+
+  .sponsor-logo-container {
+    margin-top: 2rem;
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 2rem;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .sponsor-text {
+    margin-top: 1rem;
+    width: 100%;
+    color: var(--color-pink);
+    font-size: 3rem;
+    font-style: normal;
+    text-align: center;
   }
 </style>
