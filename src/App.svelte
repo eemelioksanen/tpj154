@@ -14,7 +14,7 @@
       <Logo name="IE" />
     </div>
   </div>
-  <div class="sponsor content">
+  <div class="supporting content">
     <div class="sponsor-text">Teekkariutta tukemassa</div>
     <div class="sponsor-logo-container">
       <SponsorLogo name="TEK" width="12rem" />
@@ -33,7 +33,7 @@
     gap: 2rem;
   }
 
-  .sponsor {
+  .supporting {
     padding: 2rem;
     border-radius: 2rem;
     width: 100%;
