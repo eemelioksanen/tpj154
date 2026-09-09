@@ -1,10 +1,12 @@
 <script lang="ts">
   import Countdown from './components/Countdown.svelte'
+  import Header from './components/Header.svelte'
   import Logo from './components/Logo.svelte'
   import SponsorLogo from './components/SponsorLogo.svelte'
 </script>
 
 <div class="container">
+  <Header />
   <div class="content">
     <Countdown />
     <div class="logo-container">
@@ -41,6 +43,7 @@
   }
 
   .container {
+    margin-top: 10rem;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
