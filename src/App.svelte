@@ -15,11 +15,12 @@
     </div>
   </div>
   <div class="supporting content">
-    <div class="sponsor-text">Teekkariutta tukemassa</div>
-    <div class="sponsor-logo-container">
+    <div class="supporter-text">Teekkariutta tukemassa</div>
+    <div class="supporter-logo-container">
       <SponsorLogo name="TEK" width="12rem" />
       <SponsorLogo name="Granlund" width="10rem" />
       <SponsorLogo name="A-insinoorit" width="14rem" />
+      <SponsorLogo name="Aaltoes" width="11rem" />
     </div>
   </div>
 </div>
@@ -59,7 +60,7 @@
     flex-wrap: wrap;
   }
 
-  .sponsor-logo-container {
+  .supporter-logo-container {
     margin-top: 2rem;
     display: flex;
     width: 100%;
@@ -70,7 +71,7 @@
     flex-wrap: wrap;
   }
 
-  .sponsor-text {
+  .supporter-text {
     margin-top: 1rem;
     width: 100%;
     color: var(--color-pink);
