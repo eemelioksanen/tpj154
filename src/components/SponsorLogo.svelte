@@ -3,14 +3,15 @@
   import Granlund from '../assets/Granlund.png'
   import AInsinoorit from '../assets/A-insinoorit.png'
   import Aaltoes from '../assets/Aaltoes.png'
+  import Espoo from '../assets/Espoo.png'
 
-  type SponsorName = 'TEK' | 'Granlund' | 'A-insinoorit' | 'Aaltoes'
+  type SponsorName = 'TEK' | 'Granlund' | 'A-insinoorit' | 'Aaltoes' | 'Espoo'
 
   export let name: SponsorName
   export let width = '12rem'
   export let height = 'auto'
 
-  const logos = { TEK, Granlund, 'A-insinoorit': AInsinoorit, Aaltoes }
+  const logos = { TEK, Granlund, 'A-insinoorit': AInsinoorit, Aaltoes, Espoo }
 </script>
 
 <img

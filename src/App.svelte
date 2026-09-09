@@ -23,6 +23,7 @@
       <SponsorLogo name="Granlund" width="10rem" />
       <SponsorLogo name="A-insinoorit" width="14rem" />
       <SponsorLogo name="Aaltoes" width="11rem" />
+      <SponsorLogo name="Espoo" width="10rem" />
     </div>
   </div>
 </div>
