@@ -9,12 +9,6 @@
   <Header />
   <div class="content">
     <Countdown />
-    <div class="logo-container">
-      <Logo name="TPMK" />
-      <Logo name="AYY" />
-      <Logo name="TJ" />
-      <Logo name="IE" />
-    </div>
   </div>
   <div class="supporting content">
     <div class="supporter-text">Teekkariutta tukemassa</div>
@@ -24,6 +18,12 @@
       <SponsorLogo name="A-insinoorit" width="14rem" />
       <SponsorLogo name="Aaltoes" width="11rem" />
       <SponsorLogo name="Espoo" width="10rem" />
+    </div>
+        <div class="logo-container">
+      <Logo name="TPMK" />
+      <Logo name="AYY" />
+      <Logo name="TJ" />
+      <Logo name="IE" />
     </div>
   </div>
 </div>
@@ -44,16 +44,18 @@
   }
 
   .container {
-    margin-top: 10rem;
+    margin: 0 auto;
     min-height: 100vh;
+    max-width: 80rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 0 1rem;
+    padding: 10rem 1rem 4rem;
     box-sizing: border-box;
     width: 100%;
     gap: 10rem;
+    background-color: var(--color-light);
   }
 
   .logo-container {
