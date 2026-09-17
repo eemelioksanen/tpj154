@@ -30,14 +30,14 @@
   };
 
   const cardData = [
-    { title: 'Alkupamaus', date: '30.10.2026', description: 'Pamautetaan viikko kunnolla känytiin. Be there or be □.' },
+    { title: 'Alkupamaus', date: '30.10.2026', description: 'Pamautetaan viikko kunnolla käyntiin. Be there or be □.' },
     { title: 'International Grand Sitsis', date: '31.10.2026', description: '' },
     { title: 'Fuksien Juhlasitsit', date: '1.11.2026', description: '' },
     { title: 'Punaisen Läpilaulanta', date: '2.11.2026', description: '' },
     { title: 'Elonkorjuu', date: '3.11.2026', description: '' },
     { title: 'Polin Appro', date: '4.11.2026', description: '' },
-    { title: '154. Teekkari-perinnejuhla', date: '6.11.2026', description: '' },
-    { title: 'Teekkarisillis', date: '7.11.2026', description: '' },
+    { title: '154. Teekkari-perinnejuhla', date: '6.11.2026', description: 'Juhistetaan yhdessä 154-vuotiasta teekkariutta.' },
+    { title: 'Teekkarisillis', date: '7.11.2026', description: 'Tiiät mikä keissi bro' },
   ];
 
   const cards = createDeck().slice(0, cardData.length).map((card, index) => ({
@@ -172,8 +172,12 @@
     margin-top: 1rem;
     width: 100%;
     color: var(--color-pink);
-    font-size: 3rem;
+    font-size: clamp(2rem, 5vw, 3rem);
     font-style: normal;
     text-align: center;
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: normal;
   }
 </style>

@@ -160,9 +160,13 @@ let {
   }
 
   .back-description {
-    font-size: calc(var(--card-width) * 0.09);
-    line-height: 1.4;
+    font-size: 1rem;
+    line-height: 1.35;
     max-width: 80%;
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+    word-break: normal;
+    white-space: normal;
   }
 
   .card-title {
@@ -172,11 +176,15 @@ let {
     transform: translate(-50%, -50%);
     z-index: 1;
     font-weight: 700;
-    font-size: calc(var(--card-width) * 0.14);
+    font-size: 1.35rem;
     line-height: 1.1;
     color: #111827;
     text-align: center;
     width: 80%;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+    word-break: normal;
+    white-space: normal;
   }
 
   .card-date {
@@ -185,11 +193,15 @@ let {
     bottom: calc(var(--card-width) * 0.12);
     transform: translateX(-50%);
     z-index: 1;
-    font-size: calc(var(--card-width) * 0.09);
+    font-size: 0.9rem;
     line-height: 1.2;
     color: #6b7280;
     text-align: center;
     width: 80%;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+    word-break: normal;
+    white-space: normal;
   }
 
   .corner {
