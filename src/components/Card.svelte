@@ -86,10 +86,21 @@ let {
     position: relative;
     box-sizing: border-box;
     transition: transform 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
   }
 
   .playing-card:hover {
     transform: translateY(-5px);
+  }
+
+  .playing-card:focus,
+  .playing-card:active,
+  .playing-card:focus-visible {
+    outline: none;
+    box-shadow: none;
+    -webkit-box-shadow: none;
+    background: transparent;
   }
 
   .card-3d {

@@ -7,6 +7,7 @@
 <style>
   .header-image {
     display: block;
+    width: min(100%, 760px);
     height: auto;
     margin: 0 auto;
   }
