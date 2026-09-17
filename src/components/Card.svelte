@@ -28,15 +28,12 @@ let {
   style:--suit-color={cardSuit.color}
 >
   <div class="card-inner">
-    {#if title || date}
-      <div class="info-section">
-        {#if title}
-          <div class="card-title">{title}</div>
-        {/if}
-        {#if date}
-          <div class="card-date">{date}</div>
-        {/if}
-      </div>
+    {#if title}
+      <div class="card-title">{title}</div>
+    {/if}
+
+    {#if date}
+      <div class="card-date">{date}</div>
     {/if}
 
     <!-- Top Left Corner -->
@@ -107,32 +104,31 @@ let {
     box-sizing: border-box;
   }
 
-  .info-section {
+  .card-title {
     position: absolute;
     left: 50%;
     top: 50%;
     transform: translate(-50%, -50%);
     z-index: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    width: 80%;
-    pointer-events: none;
-  }
-
-  .card-title {
     font-weight: 700;
     font-size: calc(var(--card-width) * 0.14);
     line-height: 1.1;
     color: #111827;
+    text-align: center;
+    width: 80%;
   }
 
   .card-date {
+    position: absolute;
+    left: 50%;
+    bottom: calc(var(--card-width) * 0.12);
+    transform: translateX(-50%);
+    z-index: 1;
     font-size: calc(var(--card-width) * 0.09);
     line-height: 1.2;
     color: #6b7280;
+    text-align: center;
+    width: 80%;
   }
 
   /* ABSOLUTE POSITIONING FOR CORNERS */
