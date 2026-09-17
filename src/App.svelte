@@ -1,15 +1,61 @@
 <script lang="ts">
-  import Countdown from './components/Countdown.svelte'
   import Header from './components/Header.svelte'
   import Logo from './components/Logo.svelte'
   import SponsorLogo from './components/SponsorLogo.svelte'
+  import Card from './components/Card.svelte';
+
+  const ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
+  const suits = [
+    { sign: '♠', color: '#111827' },
+    { sign: '♥', color: '#ef4444' },
+    { sign: '♦', color: '#ef4444' },
+    { sign: '♣', color: '#111827' }
+  ];
+
+  const createDeck = () => {
+    const deck = [];
+
+    for (const suit of suits) {
+      for (const rank of ranks) {
+        deck.push({ rank, suit });
+      }
+    }
+
+    for (let i = deck.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+
+    return deck;
+  };
+
+  const cardData = [
+    { title: 'Alkupamaus', date: '30.10.2026' },
+    { title: 'International Grand Sitsis', date: '31.10.2026' },
+    { title: 'Fuksien Juhlasitsit', date: '1.11.2026' },
+    { title: 'Punaisen Läpilaulanta', date: '2.11.2026' },
+    { title: 'Elonkorjuu', date: '3.11.2026' },
+    { title: 'Polin Appro', date: '4.11.2026' },
+    { title: '154. Teekkari-perinnejuhla', date: '6.11.2026' },
+    { title: 'Teekkarisillis', date: '7.11.2026' },
+  ];
+
+  const cards = createDeck().slice(0, cardData.length).map((card, index) => ({
+    ...cardData[index],
+    rank: card.rank,
+    suit: card.suit
+  }));
 </script>
 
 <div class="container">
   <Header />
+  <div class="supporter-text">Teekkariperinneviikko</div>
   <div class="content">
-    <Countdown />
+    {#each cards as card}
+      <Card title={card.title} date={card.date} rank={card.rank} suit={card.suit} />
+    {/each}
   </div>
+
   <div class="supporting content">
     <div class="supporter-text">Teekkariutta tukemassa</div>
     <div class="supporter-logo-container">
@@ -19,7 +65,7 @@
       <SponsorLogo name="Aaltoes" width="9rem" />
       <SponsorLogo name="Espoo" width="8rem" />
     </div>
-        <div class="logo-container">
+    <div class="logo-container">
       <Logo name="TPMK" />
       <Logo name="AYY" />
       <Logo name="TJ" />
@@ -32,9 +78,11 @@
   .content {
     display: flex;
     max-width: 64rem;
-    flex-direction: column;
+    flex-direction: row;
+    justify-content: center;
     align-items: center;
     gap: 2rem;
+    flex-wrap: wrap;
   }
 
   .supporting {

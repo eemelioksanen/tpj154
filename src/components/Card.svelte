@@ -1,45 +1,61 @@
 <script>
-  let { children, width = "250px", isFlipped = false } = $props();
+let {
+    children,
+    width = "250px",
+    isFlipped = false,
+    title = "",
+    date = "",
+    rank = null,
+    suit = null
+  } = $props();
 
   const ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
   const suits = [
-    { sign: '♠', color: '#111827' }, // Black
-    { sign: '♥', color: '#ef4444' }, // Red
-    { sign: '♦', color: '#ef4444' }, // Red
-    { sign: '♣', color: '#111827' }  // Black
+    { sign: '♠', color: '#111827' },
+    { sign: '♥', color: '#ef4444' },
+    { sign: '♦', color: '#ef4444' },
+    { sign: '♣', color: '#111827' }
   ];
 
-  const rank = ranks[Math.floor(Math.random() * ranks.length)];
-  const suit = suits[Math.floor(Math.random() * suits.length)];
+  const cardRank = rank ?? ranks[Math.floor(Math.random() * ranks.length)];
+  const cardSuit = suit ?? suits[Math.floor(Math.random() * suits.length)];
 </script>
 
 <div 
   class="playing-card" 
   class:flipped={isFlipped} 
   style:--card-width={width}
-  style:--suit-color={suit.color}
+  style:--suit-color={cardSuit.color}
 >
   <div class="card-inner">
-    
+    {#if title || date}
+      <div class="info-section">
+        {#if title}
+          <div class="card-title">{title}</div>
+        {/if}
+        {#if date}
+          <div class="card-date">{date}</div>
+        {/if}
+      </div>
+    {/if}
+
     <!-- Top Left Corner -->
     <div class="corner top-left">
-      <span class="rank">{rank}</span>
-      <span class="suit">{suit.sign}</span>
+      <span class="rank">{cardRank}</span>
+      <span class="suit">{cardSuit.sign}</span>
     </div>
 
     <!-- Center Content -->
     <div class="center-content">
       {#if children}
         {@render children()}
-      {:else}
-        <span class="giant-suit">{suit.sign}</span>
       {/if}
     </div>
 
     <!-- Bottom Right Corner (Upside Down) -->
     <div class="corner bottom-right">
-      <span class="rank">{rank}</span>
-      <span class="suit">{suit.sign}</span>
+      <span class="rank">{cardRank}</span>
+      <span class="suit">{cardSuit.sign}</span>
     </div>
 
   </div>
@@ -84,7 +100,39 @@
   .card-inner {
     width: 100%;
     height: 100%;
-    position: relative; /* Context for absolute corners */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: calc(var(--card-width) * 0.12);
+    box-sizing: border-box;
+  }
+
+  .info-section {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 80%;
+    pointer-events: none;
+  }
+
+  .card-title {
+    font-weight: 700;
+    font-size: calc(var(--card-width) * 0.14);
+    line-height: 1.1;
+    color: #111827;
+  }
+
+  .card-date {
+    font-size: calc(var(--card-width) * 0.09);
+    line-height: 1.2;
+    color: #6b7280;
   }
 
   /* ABSOLUTE POSITIONING FOR CORNERS */
@@ -96,6 +144,7 @@
     font-weight: bold;
     font-size: calc(var(--card-width) * 0.15); /* Scales font with card width */
     line-height: 0.9; /* Tighter spacing between rank and suit */
+    z-index: 1;
   }
 
   /* Pushes corners to the very edge using a percentage of the width */
@@ -111,18 +160,14 @@
   }
 
   .center-content {
+    position: relative;
+    z-index: 1;
     width: 100%;
-    height: 100%;
+    flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    /* Padding prevents custom child elements from overlapping the absolute corners */
-    padding: calc(var(--card-width) * 0.2); 
     box-sizing: border-box;
-  }
-
-  .giant-suit {
-    font-size: calc(var(--card-width) * 0.4);
   }
 </style>
