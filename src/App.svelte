@@ -51,8 +51,10 @@
   <Header />
   <div class="supporter-text">Teekkariperinneviikko</div>
   <div class="content">
-    {#each cards as card}
-      <Card title={card.title} date={card.date} rank={card.rank} suit={card.suit} />
+    {#each cards as card, index}
+      <div class="deal-card" style:--deal-index={index}>
+        <Card title={card.title} date={card.date} rank={card.rank} suit={card.suit} />
+      </div>
     {/each}
   </div>
 
@@ -83,6 +85,33 @@
     align-items: center;
     gap: 2rem;
     flex-wrap: wrap;
+  }
+
+  .deal-card {
+    position: relative;
+    display: block;
+    animation: deal-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--deal-index) * 150ms);
+    z-index: calc(20 - var(--deal-index, 0));
+  }
+
+  @keyframes deal-in {
+    0% {
+      opacity: 0;
+      transform: translate(
+          calc(var(--deal-index) * -12px),
+          calc(var(--deal-index) * 18px)
+        )
+        rotate(calc(var(--deal-index) * -4deg))
+        scale(0.92);
+    }
+    35% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 1;
+      transform: translate(0, 0) rotate(0deg) scale(1);
+    }
   }
 
   .supporting {
