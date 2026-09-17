@@ -52,6 +52,6 @@ body {
 @media (max-width: 480px) {
   html,
   body {
-    --logo-size: 7rem;
+    --logo-size: 6rem;
   }
 }

@@ -13,11 +13,11 @@
   <div class="supporting content">
     <div class="supporter-text">Teekkariutta tukemassa</div>
     <div class="supporter-logo-container">
-      <SponsorLogo name="TEK" width="12rem" />
-      <SponsorLogo name="Granlund" width="10rem" />
-      <SponsorLogo name="A-insinoorit" width="14rem" />
-      <SponsorLogo name="Aaltoes" width="11rem" />
-      <SponsorLogo name="Espoo" width="10rem" />
+      <SponsorLogo name="TEK" width="10rem" />
+      <SponsorLogo name="Granlund" width="9rem" />
+      <SponsorLogo name="A-insinoorit" width="12rem" />
+      <SponsorLogo name="Aaltoes" width="9rem" />
+      <SponsorLogo name="Espoo" width="8rem" />
     </div>
         <div class="logo-container">
       <Logo name="TPMK" />
@@ -31,7 +31,7 @@
 <style>
   .content {
     display: flex;
-    max-width: 80rem;
+    max-width: 64rem;
     flex-direction: column;
     align-items: center;
     gap: 2rem;
@@ -46,7 +46,7 @@
   .container {
     margin: 0 auto;
     min-height: 100vh;
-    max-width: 80rem;
+    max-width: 64rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
