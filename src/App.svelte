@@ -91,21 +91,21 @@
     position: relative;
     display: block;
     animation: deal-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-    animation-delay: calc(var(--deal-index) * 150ms);
-    z-index: calc(20 - var(--deal-index, 0));
+    animation-delay: calc(var(--deal-index) * 180ms);
+    z-index: calc(1 + var(--deal-index, 0));
   }
 
   @keyframes deal-in {
     0% {
       opacity: 0;
       transform: translate(
-          calc(var(--deal-index) * -12px),
-          calc(var(--deal-index) * 18px)
+          calc((var(--deal-index) + 1) * -32px),
+          calc((var(--deal-index) + 1) * 28px)
         )
-        rotate(calc(var(--deal-index) * -4deg))
-        scale(0.92);
+        rotate(calc((var(--deal-index) + 1) * -6deg))
+        scale(0.86);
     }
-    35% {
+    30% {
       opacity: 1;
     }
     100% {
