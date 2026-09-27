@@ -8,6 +8,7 @@ type CardMessage = {
 type Messages = {
   weekTitle: string
   supportersTitle: string
+  calendarHint: string
   intro: {
     beforeLink: string
     linkText: string
@@ -21,6 +22,8 @@ export const messages: Record<Locale, Messages> = {
   fi: {
     weekTitle: 'Teekkariperinneviikko',
     supportersTitle: 'Teekkariutta tukemassa',
+    calendarHint:
+      'Teekkariperinneviikon tapahtumakalenteri. Lisätietoja tapahtumasta löydät klikkaamalla korttia.',
     intro: {
       beforeLink:
         'Teekkariperinnejuhla on koko Otaniemen teekkariyhteisön arvokas vuosijuhla, joka kokoaa nykyiset opiskelijat ja alumnit yhteen juhlistamaan meille rakasta teekkarikulttuuria. Teekkariperinnejuhla on kaikkien teekkareiden ja teekkarinmielisten juhla, joka on avoin kaikille ainejärjestöstä tai vuosikurssista riippumatta. Lisätietoa teekkariperinnejuhlasta löydät',
@@ -49,9 +52,11 @@ export const messages: Record<Locale, Messages> = {
   en: {
     weekTitle: 'Teekkari Tradition Week',
     supportersTitle: 'Supporting Teekkari traditions',
+    calendarHint:
+      'Teekkari Tradition Week event calendar. Click a card to find out more about the event.',
     intro: {
       beforeLink:
-        'The Teekkari Tradition Party is an annual highlight for the Otaniemi teekkari community, bringing current students and alumni together to celebrate the culture we cherish. It is a celebration for all teekkari and teekkari-minded people, open to everyone regardless of guild or year of study. Find out more about the Teekkari Heritage Celebration',
+        'The Teekkari Tradition Party is an annual highlight for the Otaniemi teekkari community, bringing current students and alumni together to celebrate the culture we cherish. It is a celebration for all teekkari and teekkari-minded people, open to everyone regardless of guild or year of study. Find out more about the Teekkari Tradition Party',
       linkText: 'below',
     },
     showFront: 'Show card front',

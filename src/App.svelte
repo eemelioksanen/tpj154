@@ -6,21 +6,7 @@
   import LanguageToggle from './components/LanguageToggle.svelte'
   import { messages, type Locale } from './i18n'
 
-  const ranks = [
-    'A',
-    '2',
-    '3',
-    '4',
-    '5',
-    '6',
-    '7',
-    '8',
-    '9',
-    '10',
-    'J',
-    'Q',
-    'K',
-  ]
+  const ranks = ['A', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']
   const suits = [
     { sign: '♠', color: '#111827' },
     { sign: '♥', color: '#ef4444' },
@@ -146,29 +132,34 @@
     {locale}
     onToggle={() => (locale = locale === 'fi' ? 'en' : 'fi')}
   />
-  <div class="supporter-text">{messages[locale].weekTitle}</div>
-  <div class="content">
-    {#each cards as card, index}
-      <div
-        id={index === heritageCardIndex ? heritageCardId : undefined}
-        class="deal-card"
-        style:--deal-index={index}
-      >
-        <Card
-          title={messages[locale].cards[index].title}
-          date={card.date}
-          description={messages[locale].cards[index].description}
-          organizers={card.organizers}
-          rank={card.rank}
-          suit={card.suit}
-          {locale}
-          isFlipped={flippedCards[index]}
-          onFlip={() => toggleCard(index)}
+  <div class="event-section">
+    <div class="supporter-text">{messages[locale].weekTitle}</div>
+    <div class="description compact-description">
+      {messages[locale].calendarHint}
+    </div>
+    <div class="content">
+      {#each cards as card, index}
+        <div
+          id={index === heritageCardIndex ? heritageCardId : undefined}
+          class="deal-card"
+          style:--deal-index={index}
         >
-          {#snippet children()}{/snippet}
-        </Card>
-      </div>
-    {/each}
+          <Card
+            title={messages[locale].cards[index].title}
+            date={card.date}
+            description={messages[locale].cards[index].description}
+            organizers={card.organizers}
+            rank={card.rank}
+            suit={card.suit}
+            {locale}
+            isFlipped={flippedCards[index]}
+            onFlip={() => toggleCard(index)}
+          >
+            {#snippet children()}{/snippet}
+          </Card>
+        </div>
+      {/each}
+    </div>
   </div>
 
   <div class="supporting content">
@@ -207,6 +198,23 @@
 
   .description a {
     color: var(--color-pink);
+  }
+
+  .compact-description {
+    padding: 0.25rem 1rem;
+    border: 0;
+  }
+
+  .event-section {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .event-section .supporter-text {
+    margin-top: 0;
   }
 
   .content {
