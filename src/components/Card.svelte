@@ -195,7 +195,7 @@
     align-items: center;
     justify-content: flex-end;
     gap: 0.2rem;
-    opacity: 0.5;
+    opacity: 0.4;
     pointer-events: none;
   }
 
