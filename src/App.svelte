@@ -2,55 +2,87 @@
   import Header from './components/Header.svelte'
   import Logo from './components/Logo.svelte'
   import SponsorLogo from './components/SponsorLogo.svelte'
-  import Card from './components/Card.svelte';
+  import Card from './components/Card.svelte'
 
-  const ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
+  const ranks = [
+    'A',
+    '2',
+    '3',
+    '4',
+    '5',
+    '6',
+    '7',
+    '8',
+    '9',
+    '10',
+    'J',
+    'Q',
+    'K',
+  ]
   const suits = [
     { sign: '♠', color: '#111827' },
     { sign: '♥', color: '#ef4444' },
     { sign: '♦', color: '#ef4444' },
-    { sign: '♣', color: '#111827' }
-  ];
+    { sign: '♣', color: '#111827' },
+  ]
 
   const createDeck = () => {
-    const deck = [];
+    const deck = []
 
     for (const suit of suits) {
       for (const rank of ranks) {
-        deck.push({ rank, suit });
+        deck.push({ rank, suit })
       }
     }
 
     for (let i = deck.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [deck[i], deck[j]] = [deck[j], deck[i]];
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[deck[i], deck[j]] = [deck[j], deck[i]]
     }
 
-    return deck;
-  };
+    return deck
+  }
 
   const cardData = [
-    { title: 'Alkupamaus', date: '30.10.2026', description: 'Pamautetaan viikko kunnolla käyntiin. Be there or be □.' },
-    { title: 'International Grand Sitsis', date: '31.10.2026', description: '' },
+    {
+      title: 'Alkupamaus',
+      date: '30.10.2026',
+      description: 'Pamautetaan viikko kunnolla käyntiin. Be there or be □.',
+    },
+    {
+      title: 'International Grand Sitsis',
+      date: '31.10.2026',
+      description: '',
+    },
     { title: 'Fuksien Juhlasitsit', date: '1.11.2026', description: '' },
     { title: 'Punaisen Läpilaulanta', date: '2.11.2026', description: '' },
     { title: 'Elonkorjuu', date: '3.11.2026', description: '' },
     { title: 'Polin Appro', date: '4.11.2026', description: '' },
-    { title: '154. Teekkari-perinnejuhla', date: '6.11.2026', description: 'Juhistetaan yhdessä 154-vuotiasta teekkariutta.' },
-    { title: 'Teekkarisillis', date: '7.11.2026', description: 'Tiiät mikä keissi bro' },
-  ];
+    {
+      title: '154. Teekkari-perinnejuhla',
+      date: '6.11.2026',
+      description: 'Juhistetaan yhdessä 154-vuotiasta teekkariutta.',
+    },
+    {
+      title: 'Teekkarisillis',
+      date: '7.11.2026',
+      description: 'Tiiät mikä keissi bro',
+    },
+  ]
 
-  const cards = createDeck().slice(0, cardData.length).map((card, index) => ({
-    ...cardData[index],
-    rank: card.rank,
-    suit: card.suit
-  }));
+  const cards = createDeck()
+    .slice(0, cardData.length)
+    .map((card, index) => ({
+      ...cardData[index],
+      rank: card.rank,
+      suit: card.suit,
+    }))
 
-  let flippedCards = $state(Array(cardData.length).fill(false));
+  let flippedCards = $state(Array(cardData.length).fill(false))
 
   const toggleCard = (index: number) => {
-    flippedCards[index] = !flippedCards[index];
-  };
+    flippedCards[index] = !flippedCards[index]
+  }
 </script>
 
 <div class="container">
@@ -67,7 +99,9 @@
           suit={card.suit}
           isFlipped={flippedCards[index]}
           onFlip={() => toggleCard(index)}
-        />
+        >
+          {#snippet children()}{/snippet}
+        </Card>
       </div>
     {/each}
   </div>
@@ -116,8 +150,7 @@
           calc((var(--deal-index) + 1) * -32px),
           calc((var(--deal-index) + 1) * 28px)
         )
-        rotate(calc((var(--deal-index) + 1) * -6deg))
-        scale(0.86);
+        rotate(calc((var(--deal-index) + 1) * -6deg)) scale(0.86);
     }
     30% {
       opacity: 1;
