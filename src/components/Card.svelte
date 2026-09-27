@@ -1,30 +1,44 @@
 <script>
-let {
+  let {
     children,
-    width = "250px",
+    width = '250px',
     isFlipped = false,
-    title = "",
-    date = "",
-    description = "",
+    title = '',
+    date = '',
+    description = '',
     rank = null,
     suit = null,
-    onFlip = () => {}
-  } = $props();
+    onFlip = () => {},
+  } = $props()
 
-  const ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
+  const ranks = [
+    'A',
+    '2',
+    '3',
+    '4',
+    '5',
+    '6',
+    '7',
+    '8',
+    '9',
+    '10',
+    'J',
+    'Q',
+    'K',
+  ]
   const suits = [
     { sign: '♠', color: '#111827' },
     { sign: '♥', color: '#ef4444' },
     { sign: '♦', color: '#ef4444' },
-    { sign: '♣', color: '#111827' }
-  ];
+    { sign: '♣', color: '#111827' },
+  ]
 
-  const cardRank = rank ?? ranks[Math.floor(Math.random() * ranks.length)];
-  const cardSuit = suit ?? suits[Math.floor(Math.random() * suits.length)];
+  const cardRank = rank ?? ranks[Math.floor(Math.random() * ranks.length)]
+  const cardSuit = suit ?? suits[Math.floor(Math.random() * suits.length)]
 
   const flipCard = () => {
-    onFlip();
-  };
+    onFlip()
+  }
 </script>
 
 <button
@@ -118,6 +132,7 @@ let {
   .card-face {
     position: absolute;
     inset: 0;
+    -webkit-backface-visibility: hidden;
     backface-visibility: hidden;
     border-radius: calc(var(--card-width) * 0.05);
     overflow: hidden;
@@ -127,6 +142,7 @@ let {
   .card-front {
     background-color: white;
     color: var(--suit-color);
+    transform: rotateY(0deg);
     border: none;
   }
 
