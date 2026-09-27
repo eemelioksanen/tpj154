@@ -1,5 +1,6 @@
 <script>
   import OrganizerLogo from './OrganizerLogo.svelte'
+  import { messages } from '../i18n'
 
   let {
     children,
@@ -9,10 +10,12 @@
     date = '',
     description = '',
     organizers = [],
+    locale = 'fi',
     rank = null,
     suit = null,
     onFlip = () => {},
   } = $props()
+  const cardMessages = $derived(messages[locale === 'en' ? 'en' : 'fi'])
 
   const ranks = [
     'A',
@@ -50,7 +53,7 @@
   style:--card-width={width}
   style:--suit-color={cardSuit.color}
   type="button"
-  aria-label={isFlipped ? 'Show card front' : 'Show card back'}
+  aria-label={isFlipped ? cardMessages.showFront : cardMessages.showBack}
   onclick={flipCard}
 >
   <div class="card-3d">

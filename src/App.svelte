@@ -3,6 +3,8 @@
   import Logo from './components/Logo.svelte'
   import SponsorLogo from './components/SponsorLogo.svelte'
   import Card from './components/Card.svelte'
+  import LanguageToggle from './components/LanguageToggle.svelte'
+  import { messages, type Locale } from './i18n'
 
   const ranks = [
     'A',
@@ -43,60 +45,37 @@
     return deck
   }
 
-  type CardData = {
-    title: string
-    date: string
-    description: string
-    organizers: string[]
-  }
-
-  const cardData: CardData[] = [
+  const cardData = [
     {
-      title: 'Alkupamaus',
       date: '30.10.2026',
-      description: 'Pamautetaan viikko kunnolla käyntiin. Be there or be □.',
       organizers: ['tptmk'],
     },
     {
-      title: 'International Grand Sitsis',
       date: '31.10.2026',
-      description: '',
       organizers: ['kvtmk'],
     },
     {
-      title: 'Fuksien Juhlasitsit',
       date: '1.11.2026',
-      description: '',
       organizers: ['ftmk'],
     },
     {
-      title: 'Punaisen Läpilaulanta',
       date: '2.11.2026',
-      description: '',
       organizers: ['lutku'],
     },
     {
-      title: 'Elonkorjuu',
       date: '3.11.2026',
-      description: '',
       organizers: ['gayy', 'jalostajat', 'tktmk'],
     },
     {
-      title: 'Polin Appro',
       date: '4.11.2026',
-      description: '',
       organizers: ['ie'],
     },
     {
-      title: '154. Teekkari-perinnejuhla',
       date: '6.11.2026',
-      description: 'Juhistetaan yhdessä 154-vuotiasta teekkariutta.',
       organizers: ['tptmk'],
     },
     {
-      title: 'Teekkarisillis',
       date: '7.11.2026',
-      description: 'Tiiät mikä keissi bro',
       organizers: ['tptmk'],
     },
   ]
@@ -110,6 +89,11 @@
     }))
 
   let flippedCards = $state(Array(cardData.length).fill(false))
+  let locale = $state<Locale>('fi')
+
+  $effect(() => {
+    document.documentElement.lang = locale
+  })
 
   const toggleCard = (index: number) => {
     flippedCards[index] = !flippedCards[index]
@@ -118,17 +102,22 @@
 
 <div class="container">
   <Header />
-  <div class="supporter-text">Teekkariperinneviikko</div>
+  <LanguageToggle
+    {locale}
+    onToggle={() => (locale = locale === 'fi' ? 'en' : 'fi')}
+  />
+  <div class="supporter-text">{messages[locale].weekTitle}</div>
   <div class="content">
     {#each cards as card, index}
       <div class="deal-card" style:--deal-index={index}>
         <Card
-          title={card.title}
+          title={messages[locale].cards[index].title}
           date={card.date}
-          description={card.description}
+          description={messages[locale].cards[index].description}
           organizers={card.organizers}
           rank={card.rank}
           suit={card.suit}
+          {locale}
           isFlipped={flippedCards[index]}
           onFlip={() => toggleCard(index)}
         >
@@ -139,7 +128,7 @@
   </div>
 
   <div class="supporting content">
-    <div class="supporter-text">Teekkariutta tukemassa</div>
+    <div class="supporter-text">{messages[locale].supportersTitle}</div>
     <div class="supporter-logo-container">
       <SponsorLogo name="TEK" width="10rem" />
       <SponsorLogo name="Granlund" width="9rem" />
@@ -200,6 +189,7 @@
   }
 
   .container {
+    position: relative;
     margin: 0 auto;
     min-height: 100vh;
     max-width: 64rem;
