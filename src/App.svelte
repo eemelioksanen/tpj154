@@ -88,6 +88,8 @@
       suit: card.suit,
     }))
 
+  const heritageCardIndex = 6
+  const heritageCardId = 'teekkari-perinnejuhla-card'
   let flippedCards = $state(Array(cardData.length).fill(false))
   let locale = $state<Locale>('fi')
 
@@ -98,10 +100,48 @@
   const toggleCard = (index: number) => {
     flippedCards[index] = !flippedCards[index]
   }
+
+  const scrollToHeritageCard = (target: HTMLElement) => {
+    const startY = window.scrollY
+    const targetBounds = target.getBoundingClientRect()
+    const targetY =
+      startY + targetBounds.top - (window.innerHeight - targetBounds.height) / 2
+    const startTime = performance.now()
+    const duration = 700
+
+    const animate = (currentTime: number) => {
+      const progress = Math.min((currentTime - startTime) / duration, 1)
+      const easedProgress = (1 - Math.cos(Math.PI * progress)) / 2
+
+      window.scrollTo(0, startY + (targetY - startY) * easedProgress)
+
+      if (progress < 1) {
+        requestAnimationFrame(animate)
+      }
+    }
+
+    requestAnimationFrame(animate)
+  }
+
+  const goToHeritageCard = (event: MouseEvent) => {
+    event.preventDefault()
+
+    const target = document.getElementById(heritageCardId)
+
+    if (target) {
+      scrollToHeritageCard(target)
+    }
+  }
 </script>
 
 <div class="container">
   <Header />
+  <div class="description">
+    {messages[locale].intro.beforeLink}{' '}
+    <a href={`#${heritageCardId}`} onclick={goToHeritageCard}
+      >{messages[locale].intro.linkText}</a
+    >.
+  </div>
   <LanguageToggle
     {locale}
     onToggle={() => (locale = locale === 'fi' ? 'en' : 'fi')}
@@ -109,7 +149,11 @@
   <div class="supporter-text">{messages[locale].weekTitle}</div>
   <div class="content">
     {#each cards as card, index}
-      <div class="deal-card" style:--deal-index={index}>
+      <div
+        id={index === heritageCardIndex ? heritageCardId : undefined}
+        class="deal-card"
+        style:--deal-index={index}
+      >
         <Card
           title={messages[locale].cards[index].title}
           date={card.date}
@@ -146,6 +190,25 @@
 </div>
 
 <style>
+  .description {
+    width: 100%;
+    max-width: 48rem;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 1.5rem 2rem;
+    border-block: 1px solid var(--color-pink);
+    color: var(--color-brown);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    text-align: center;
+    text-wrap: pretty;
+  }
+
+  .description a {
+    color: var(--color-pink);
+  }
+
   .content {
     display: flex;
     max-width: 64rem;
