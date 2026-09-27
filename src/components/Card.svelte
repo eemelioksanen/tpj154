@@ -1,4 +1,6 @@
 <script>
+  import OrganizerLogo from './OrganizerLogo.svelte'
+
   let {
     children,
     width = '250px',
@@ -6,6 +8,7 @@
     title = '',
     date = '',
     description = '',
+    organizers = [],
     rank = null,
     suit = null,
     onFlip = () => {},
@@ -53,6 +56,20 @@
   <div class="card-3d">
     <div class="card-face card-front">
       <div class="card-inner">
+        {#if organizers.length}
+          <div
+            class="organizer-watermarks"
+            class:single={organizers.length === 1}
+            aria-hidden="true"
+          >
+            {#each organizers as organizer}
+              <div class="organizer-mark">
+                <OrganizerLogo name={organizer} />
+              </div>
+            {/each}
+          </div>
+        {/if}
+
         {#if title}
           <div class="card-title">{title}</div>
         {/if}
@@ -151,7 +168,9 @@
     color: white;
     transform: rotateY(180deg);
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    align-content: center;
     justify-content: center;
   }
 
@@ -163,6 +182,37 @@
     flex-direction: column;
     padding: calc(var(--card-width) * 0.12);
     box-sizing: border-box;
+  }
+
+  .organizer-watermarks {
+    position: absolute;
+    top: calc(var(--card-width) * 0.04);
+    right: 5%;
+    width: 56%;
+    height: 14%;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.2rem;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  .organizer-mark {
+    display: flex;
+    flex: 0 0 auto;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .organizer-watermarks.single {
+    right: 4%;
+  }
+
+  .organizer-watermarks.single .organizer-mark {
+    justify-content: flex-end;
   }
 
   .card-back-inner {

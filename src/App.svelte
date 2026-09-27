@@ -43,30 +43,61 @@
     return deck
   }
 
-  const cardData = [
+  type CardData = {
+    title: string
+    date: string
+    description: string
+    organizers: string[]
+  }
+
+  const cardData: CardData[] = [
     {
       title: 'Alkupamaus',
       date: '30.10.2026',
       description: 'Pamautetaan viikko kunnolla käyntiin. Be there or be □.',
+      organizers: ['tptmk'],
     },
     {
       title: 'International Grand Sitsis',
       date: '31.10.2026',
       description: '',
+      organizers: ['kvtmk'],
     },
-    { title: 'Fuksien Juhlasitsit', date: '1.11.2026', description: '' },
-    { title: 'Punaisen Läpilaulanta', date: '2.11.2026', description: '' },
-    { title: 'Elonkorjuu', date: '3.11.2026', description: '' },
-    { title: 'Polin Appro', date: '4.11.2026', description: '' },
+    {
+      title: 'Fuksien Juhlasitsit',
+      date: '1.11.2026',
+      description: '',
+      organizers: ['ftmk'],
+    },
+    {
+      title: 'Punaisen Läpilaulanta',
+      date: '2.11.2026',
+      description: '',
+      organizers: ['lutku'],
+    },
+    {
+      title: 'Elonkorjuu',
+      date: '3.11.2026',
+      description: '',
+      organizers: ['gayy', 'jalostajat', 'tktmk'],
+    },
+    {
+      title: 'Polin Appro',
+      date: '4.11.2026',
+      description: '',
+      organizers: ['ie'],
+    },
     {
       title: '154. Teekkari-perinnejuhla',
       date: '6.11.2026',
       description: 'Juhistetaan yhdessä 154-vuotiasta teekkariutta.',
+      organizers: ['tptmk'],
     },
     {
       title: 'Teekkarisillis',
       date: '7.11.2026',
       description: 'Tiiät mikä keissi bro',
+      organizers: ['tptmk'],
     },
   ]
 
@@ -95,6 +126,7 @@
           title={card.title}
           date={card.date}
           description={card.description}
+          organizers={card.organizers}
           rank={card.rank}
           suit={card.suit}
           isFlipped={flippedCards[index]}

@@ -6,6 +6,7 @@
   import kvtmk from '../assets/organizer_logos/kvtmk.svg'
   import lutku from '../assets/organizer_logos/lutku.svg'
   import tktmk from '../assets/organizer_logos/tktmk.svg'
+  import tptmk from '../assets/organizer_logos/tptmk.svg'
 
   type OrganizerName =
     | 'ftmk'
@@ -15,18 +16,21 @@
     | 'kvtmk'
     | 'lutku'
     | 'tktmk'
+    | 'tptmk'
 
   export let name: OrganizerName
 
-  const logos = { ftmk, gayy, ie, jalostajat, kvtmk, lutku, tktmk }
+  const logos = { ftmk, gayy, ie, jalostajat, kvtmk, lutku, tktmk, tptmk }
 </script>
 
 <img src={logos[name]} alt={`${name} organizer logo`} />
 
 <style>
   img {
-    max-width: 60%;
-    max-height: 28%;
+    flex: 0 0 auto;
+    width: auto;
+    height: 78%;
+    max-height: 90%;
     object-fit: contain;
   }
 </style>
