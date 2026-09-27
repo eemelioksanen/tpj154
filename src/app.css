@@ -32,6 +32,7 @@ body {
 
   /* The magic math: background-size is 2x the square size */
   background-size: calc(var(--square-size) * 2) calc(var(--square-size) * 2);
+  background-attachment: fixed;
 
   /* Offset the gradients to create the alternating pattern */
   background-position:
