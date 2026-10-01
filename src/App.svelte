@@ -171,6 +171,7 @@
       <SponsorLogo name="Aaltoes" width="9rem" />
       <SponsorLogo name="Espoo" width="10rem" />
       <SponsorLogo name="Neste" width="10rem" />
+      <SponsorLogo name="TTER" width="5rem" />
     </div>
     <div class="logo-container">
       <Logo name="TPMK" />

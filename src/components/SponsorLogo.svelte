@@ -5,6 +5,7 @@
   import Aaltoes from '../assets/Aaltoes.png'
   import Espoo from '../assets/Espoo.png'
   import Neste from '../assets/Neste.png'
+  import TTER from '../assets/TTER.png'
 
   type SponsorName =
     | 'TEK'
@@ -13,6 +14,7 @@
     | 'Aaltoes'
     | 'Espoo'
     | 'Neste'
+    | 'TTER'
 
   export let name: SponsorName
   export let width = '12rem'
@@ -25,6 +27,7 @@
     Aaltoes,
     Espoo,
     Neste,
+    TTER,
   }
 </script>
 
