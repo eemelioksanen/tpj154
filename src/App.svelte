@@ -4,6 +4,7 @@
   import SponsorLogo from './components/SponsorLogo.svelte'
   import Card from './components/Card.svelte'
   import LanguageToggle from './components/LanguageToggle.svelte'
+  import HeaderIcon from './components/HeaderIcon.svelte'
   import { messages, type Locale } from './i18n'
 
   const ranks = ['A', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K']
@@ -133,7 +134,11 @@
     onToggle={() => (locale = locale === 'fi' ? 'en' : 'fi')}
   />
   <div class="event-section">
-    <div class="supporter-text">{messages[locale].weekTitle}</div>
+    <div class="title-row">
+      <HeaderIcon name="hevonen" size="small" />
+      <div class="supporter-text">{messages[locale].weekTitle}</div>
+      <HeaderIcon name="sotilas" size="small" />
+    </div>
     <div class="description compact-description">
       {messages[locale].calendarHint}
     </div>
@@ -163,7 +168,11 @@
   </div>
 
   <div class="supporting content">
-    <div class="supporter-text">{messages[locale].supportersTitle}</div>
+    <div class="title-row supporter-title-row">
+      <HeaderIcon name="sotilas" size="small" />
+      <div class="supporter-text">{messages[locale].supportersTitle}</div>
+      <HeaderIcon name="kuningas" size="small" />
+    </div>
     <div class="supporter-logo-container">
       <SponsorLogo name="TEK" width="10rem" />
       <SponsorLogo name="Granlund" width="8rem" />
@@ -296,9 +305,21 @@
     flex-wrap: wrap;
   }
 
+  .title-row {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+  }
+
+  .supporter-title-row {
+    margin-bottom: 1rem;
+  }
+
   .supporter-text {
     margin-top: 1rem;
-    width: 100%;
+    width: auto;
     color: var(--color-pink);
     font-size: clamp(2rem, 5vw, 3rem);
     font-style: normal;
