@@ -169,7 +169,8 @@
       <SponsorLogo name="Granlund" width="9rem" />
       <SponsorLogo name="A-insinoorit" width="12rem" />
       <SponsorLogo name="Aaltoes" width="9rem" />
-      <SponsorLogo name="Espoo" width="8rem" />
+      <SponsorLogo name="Espoo" width="10rem" />
+      <SponsorLogo name="Neste" width="10rem" />
     </div>
     <div class="logo-container">
       <Logo name="TPMK" />
