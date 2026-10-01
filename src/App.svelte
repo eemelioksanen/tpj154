@@ -166,7 +166,7 @@
     <div class="supporter-text">{messages[locale].supportersTitle}</div>
     <div class="supporter-logo-container">
       <SponsorLogo name="TEK" width="10rem" />
-      <SponsorLogo name="Granlund" width="9rem" />
+      <SponsorLogo name="Granlund" width="8rem" />
       <SponsorLogo name="A-insinoorit" width="12rem" />
       <SponsorLogo name="Aaltoes" width="9rem" />
       <SponsorLogo name="Espoo" width="10rem" />
