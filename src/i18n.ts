@@ -72,7 +72,7 @@ export const messages: Record<Locale, Messages> = {
       { title: 'Harvest Festival', description: '' },
       { title: 'Poli Appro', description: '' },
       {
-        title: '154th Teekkari Tradition Party',
+        title: '154th Teekkari Tradition Ball',
         description: "Let's celebrate 154 years of Teekkari culture together.",
       },
       {
