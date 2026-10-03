@@ -76,7 +76,6 @@
     }))
 
   const heritageCardIndex = 6
-  const heritageCardId = 'teekkari-perinnejuhla-card'
   let flippedCards = $state(Array(cardData.length).fill(false))
   let locale = $state<Locale>('fi')
 
@@ -87,45 +86,13 @@
   const toggleCard = (index: number) => {
     flippedCards[index] = !flippedCards[index]
   }
-
-  const scrollToHeritageCard = (target: HTMLElement) => {
-    const startY = window.scrollY
-    const targetBounds = target.getBoundingClientRect()
-    const targetY =
-      startY + targetBounds.top - (window.innerHeight - targetBounds.height) / 2
-    const startTime = performance.now()
-    const duration = 700
-
-    const animate = (currentTime: number) => {
-      const progress = Math.min((currentTime - startTime) / duration, 1)
-      const easedProgress = (1 - Math.cos(Math.PI * progress)) / 2
-
-      window.scrollTo(0, startY + (targetY - startY) * easedProgress)
-
-      if (progress < 1) {
-        requestAnimationFrame(animate)
-      }
-    }
-
-    requestAnimationFrame(animate)
-  }
-
-  const goToHeritageCard = (event: MouseEvent) => {
-    event.preventDefault()
-
-    const target = document.getElementById(heritageCardId)
-
-    if (target) {
-      scrollToHeritageCard(target)
-    }
-  }
 </script>
 
 <div class="container">
   <Header />
   <div class="description">
     {messages[locale].intro.beforeLink}{' '}
-    <a href={`#${heritageCardId}`} onclick={goToHeritageCard}
+    <a href="https://kide.app/events/dbc6d115-eb59-4223-a171-8a2f17498aa5"
       >{messages[locale].intro.linkText}</a
     >.
   </div>
@@ -144,11 +111,7 @@
     </div>
     <div class="content">
       {#each cards as card, index}
-        <div
-          id={index === heritageCardIndex ? heritageCardId : undefined}
-          class="deal-card"
-          style:--deal-index={index}
-        >
+        <div class="deal-card" style:--deal-index={index}>
           <Card
             title={messages[locale].cards[index].title}
             date={card.date}

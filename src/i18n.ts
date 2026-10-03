@@ -26,8 +26,8 @@ export const messages: Record<Locale, Messages> = {
       'Teekkariperinneviikon tapahtumakalenteri. Lisätietoja tapahtumasta löydät klikkaamalla korttia.',
     intro: {
       beforeLink:
-        'Teekkariperinnejuhla on koko Otaniemen teekkariyhteisön arvokas vuosijuhla, joka kokoaa nykyiset opiskelijat ja alumnit yhteen juhlistamaan meille rakasta teekkarikulttuuria. Teekkariperinnejuhla on kaikkien teekkareiden ja teekkarinmielisten juhla, joka on avoin kaikille ainejärjestöstä tai vuosikurssista riippumatta. Lisätietoa teekkariperinnejuhlasta löydät',
-      linkText: 'alempaa',
+        'Teekkariperinnejuhla on koko Otaniemen teekkariyhteisön arvokas vuosijuhla, joka kokoaa nykyiset opiskelijat ja alumnit yhteen juhlistamaan meille rakasta teekkarikulttuuria. Teekkariperinnejuhla on kaikkien teekkareiden ja teekkarinmielisten juhla, joka on avoin kaikille ainejärjestöstä tai vuosikurssista riippumatta. Liput Teekkariperinnejuhlaan löydät',
+      linkText: 'kide.appista',
     },
     showFront: 'Näytä kortin etupuoli',
     showBack: 'Näytä kortin kääntöpuoli',
@@ -79,8 +79,8 @@ export const messages: Record<Locale, Messages> = {
       'Teekkari Tradition Week event calendar. Click a card to find out more about the event.',
     intro: {
       beforeLink:
-        'The Teekkari Tradition Party is an annual highlight for the Otaniemi teekkari community, bringing current students and alumni together to celebrate the culture we cherish. It is a celebration for all teekkari and teekkari-minded people, open to everyone regardless of guild or year of study. Find out more about the Teekkari Tradition Party',
-      linkText: 'below',
+        'The Teekkari Tradition Party is an annual highlight for the Otaniemi teekkari community, bringing current students and alumni together to celebrate the culture we cherish. It is a celebration for all teekkari and teekkari-minded people, open to everyone regardless of guild or year of study. You can find the tickets to Teekkari Tradition ball on',
+      linkText: 'kide.app',
     },
     showFront: 'Show card front',
     showBack: 'Show card back',
