@@ -1,26 +1,26 @@
-export type Locale = 'fi' | 'en';
+export type Locale = 'fi' | 'en'
 
 type CardMessage = {
-  title: string;
-  description: string;
-};
+  title: string
+  description: string
+}
 
 type Messages = {
-  weekTitle: string;
-  supportersTitle: string;
-  calendarHint: string;
+  weekTitle: string
+  supportersTitle: string
+  calendarHint: string
   intro: {
-    beforeLink: string;
-    linkText: string;
-  };
-  showFront: string;
-  showBack: string;
-  cards: CardMessage[];
-};
+    beforeLink: string
+    linkText: string
+  }
+  showFront: string
+  showBack: string
+  cards: CardMessage[]
+}
 
 export const messages: Record<Locale, Messages> = {
   fi: {
-    weekTitle: 'Teekkariperinneviikko',
+    weekTitle: 'Teekkari\u00adperinneviikko',
     supportersTitle: 'Teekkariutta tukemassa',
     calendarHint:
       'Teekkariperinneviikon tapahtumakalenteri. Lisätietoja tapahtumasta löydät klikkaamalla korttia.',
@@ -122,4 +122,4 @@ export const messages: Record<Locale, Messages> = {
       },
     ],
   },
-};
+}

@@ -174,13 +174,27 @@
       <HeaderIcon name="kuningas" size="small" />
     </div>
     <div class="supporter-logo-container">
-      <SponsorLogo name="TEK" width="10rem" />
-      <SponsorLogo name="Granlund" width="8rem" />
-      <SponsorLogo name="A-insinoorit" width="12rem" />
-      <SponsorLogo name="Aaltoes" width="9rem" />
-      <SponsorLogo name="Espoo" width="10rem" />
-      <SponsorLogo name="Neste" width="10rem" />
-      <SponsorLogo name="TTER" width="5rem" />
+      <div class="sponsor-logo-item">
+        <SponsorLogo name="TEK" width="10rem" />
+      </div>
+      <div class="sponsor-logo-item">
+        <SponsorLogo name="Granlund" width="8rem" />
+      </div>
+      <div class="sponsor-logo-item">
+        <SponsorLogo name="A-insinoorit" width="12rem" />
+      </div>
+      <div class="sponsor-logo-item">
+        <SponsorLogo name="Aaltoes" width="9rem" />
+      </div>
+      <div class="sponsor-logo-item">
+        <SponsorLogo name="Espoo" width="10rem" />
+      </div>
+      <div class="sponsor-logo-item">
+        <SponsorLogo name="Neste" width="10rem" />
+      </div>
+      <div class="sponsor-logo-item">
+        <SponsorLogo name="TTER" width="5rem" />
+      </div>
     </div>
     <div class="logo-container">
       <Logo name="TPMK" />
@@ -299,10 +313,28 @@
     display: flex;
     width: 100%;
     box-sizing: border-box;
-    gap: 2rem;
-    justify-content: space-evenly;
+    gap: 2rem 1rem;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
+  }
+
+  .sponsor-logo-item {
+    box-sizing: border-box;
+    flex: 0 0 calc((100% - 3rem) / 4);
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  .sponsor-logo-item :global(img) {
+    max-width: 100%;
+  }
+
+  @media (max-width: 480px) {
+    .sponsor-logo-item {
+      flex-basis: calc((100% - 1rem) / 2);
+    }
   }
 
   .title-row {
@@ -325,8 +357,8 @@
     font-style: normal;
     text-align: center;
     line-height: 1.1;
-    overflow-wrap: anywhere;
-    word-break: break-word;
+    overflow-wrap: normal;
+    word-break: normal;
     white-space: normal;
   }
 </style>
