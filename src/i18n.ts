@@ -144,38 +144,42 @@ export const messages: Record<Locale, Messages> = {
     cards: [
       {
         title: 'Opening Event',
-        description: "Let's kick off the week with a bang. Be there or be □.",
+        description:
+          'Raise your glasses to 154 years of Teekkari culture and kick off the week in grand style! Be there or be □.',
       },
       {
         title: 'International Grand Sitsis',
         description:
-          'The most grand and spectacular sitsit of the entire international first-year cohort!',
+          'The grandest and most spectacular sitsit of the international fuksi year.',
       },
       {
-        title: "Fuksis' Jubilee Sitsit",
-        description: 'The most festive sitsit of the fuksi year.',
+        title: "First-Year Students' Celebration Sitsit",
+        description:
+          'The finest sitsit of the fuksi year, bringing all fuksis together.',
       },
       {
         title: 'Red songbook Sing-Along',
         description:
-          'Welcome to sing through the Red Songbook together! This free and open event welcomes everyone, and you can stop by whenever it suits you or take on the challenge to sing every song through.',
+          'Come sing through the Red Songbook together—after all, a teekkari would rather sing than sing well! Drop by for a while or take on the challenge of singing the whole book.',
       },
       {
         title: 'Harvest Festival',
         description:
-          'Harvest Festival is a celebration of culture and sensory experiences, where you can enjoy delicious food and drinks, participate in tasting sessions, and take in fantastic performances!',
+          'Harvest Festival brings together high-quality culture and sensory experiences. Enjoy delicious food and refreshments, take part in drink tastings, and enjoy wonderful performances!',
       },
       {
         title: 'Poli Appro',
-        description: "Welcome to the autumn's biggest and liveliest appro.",
+        description:
+          "Otaniemi's own IE presents the autumn's biggest and liveliest appro!",
       },
       {
         title: '154th Teekkari Tradition Ball',
-        description: "Let's celebrate 154 years of Teekkari culture together.",
+        description: "Let's gather to celebrate 154 years of Teekkari culture.",
       },
       {
         title: 'Teekkari Herring Brunch',
-        description: 'You know the deal, bro.',
+        description:
+          'Teekkari Tradition Week culminates in the Teekkari Herring Brunch, where you can recover from the night before without worrying about tomorrow!',
       },
     ],
   },
