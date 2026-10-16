@@ -91,10 +91,17 @@
 <div class="container">
   <Header />
   <div class="description">
-    {messages[locale].intro.beforeLink}{' '}
-    <a href="https://kide.app/events/dbc6d115-eb59-4223-a171-8a2f17498aa5"
-      >{messages[locale].intro.linkText}</a
-    >.
+    {#each messages[locale].intro as block}
+      <p>
+        {#if block.type === 'title'}
+          <strong>{block.text}</strong>
+        {:else}
+          {block.text}{#if block.link}<a href={block.link.href}
+            >{block.link.text}</a
+          >{/if}{block.suffix ?? ''}
+        {/if}
+      </p>
+    {/each}
   </div>
   <LanguageToggle
     {locale}
@@ -182,6 +189,14 @@
     line-height: 1.7;
     text-align: center;
     text-wrap: pretty;
+  }
+
+  .description p {
+    margin: 0 0 1rem;
+  }
+
+  .description p:last-child {
+    margin-bottom: 0;
   }
 
   .description a {
